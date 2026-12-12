@@ -1,0 +1,19 @@
+# Built
+/dec/
+/build/
+/bb_port/
+*.class
+*.dex
+*.idsig
+*.apk.idsig
+
+# IDE / OS
+.idea/
+*.iml
+.gradle/
+.DS_Store
+Thumbs.db
+
+# Local / secrets (kept intentionally — see keystore/README.md)
+# If you fork this repo for your own distribution, remove these and use your own key.
+# *.jks
