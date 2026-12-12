@@ -10,8 +10,18 @@
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Android-3ddc84.svg)
+![Downloads](https://img.shields.io/github/downloads/toxicamit07s/Infinity/total?color=2ea44f)
+
+<a href="https://github.com/toxicamit07s/Infinity/releases/latest">
+  <img src="https://img.shields.io/badge/⬇_Download_APK-2ea44f?style=for-the-badge&logo=android&logoColor=white" alt="Download APK">
+</a>
+<a href="https://github.com/toxicamit07s/Infinity/stargazers">
+  <img src="https://img.shields.io/github/stars/toxicamit07s/Infinity?style=for-the-badge&color=f5c542" alt="Stars">
+</a>
 
 </div>
+
+### 📸 Screenshot
 
 <p align="center">
   <img src="docs/screenshots/home.png" width="320" alt="Infinity home screen">
@@ -74,8 +84,10 @@ The home screen *is* the customizer — no separate screen, no extra mode to hun
 
 ## 📦 Download
 
-Grab the latest signed APK from the [`release/`](release) folder or the
-**Releases** page.
+**[⬇️ Download the latest APK from Releases](https://github.com/toxicamit07s/Infinity/releases/latest)**
+
+Every release is signed and checksummed. The current build is also committed in
+[`release/`](release).
 
 | File | Version | Size | SHA-256 |
 |---|---|---|---|
@@ -154,6 +166,30 @@ apksigner sign --ks keystore/infinity-release.jks \
   --ks-pass pass:Infinity2025 --key-pass pass:Infinity2025 \
   --ks-key-alias infinity --out Infinity-v1.0.0.apk base.apk
 ```
+
+---
+
+## ❓ FAQ
+
+**Will a new version keep my apps and data?**
+Yes — as long as the update is signed with the **same key** (the one in
+[`keystore/`](keystore)). Updating over a build signed with a different key fails with
+`INSTALL_FAILED_UPDATE_INCOMPATIBLE`.
+
+**Install fails with `INSTALL_FAILED_DUPLICATE_PERMISSION`?**
+That happens when the package id was renamed but some provider authorities or the
+`DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION` still use the old id. Every reference must
+match `org.infinity.toxicamit7s` (fixed in v1.0.0).
+
+**Does Infinity need root?**
+No. It runs as a normal app using a virtualisation container.
+
+**Some games / banking apps crash inside Infinity?**
+Apps with strong native anti-virtualisation protection can detect the container and
+crash. Those are best run outside Infinity.
+
+**Building it myself?**
+See [docs/BUILDING.md](docs/BUILDING.md).
 
 ---
 
