@@ -6,7 +6,7 @@
 
 **Run apps in a private, isolated space — with a home screen you can truly make your own.**
 
-`org.infinity.toxicamit7s` · v1.0.0 · Android 7.0+ (API 24)
+`org.infinity.toxicamit7s` · v1.1.0 · Android 7.0+ (API 24)
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-Android-3ddc84.svg)
@@ -91,20 +91,21 @@ Every release is signed and checksummed. The current build is also committed in
 
 | File | Version | Size | SHA-256 |
 |---|---|---|---|
+| `Infinity-v1.1.0.apk` | v1.1.0 | ~8.1 MB | `57f01cd67eecb621fd71a63efafff57565915b297100f21b65e958dd90dae3c6` |
 | `Infinity-v1.0.0.apk` | v1.0.0 | ~8.1 MB | `6a1336501d37f005a2258691db53fc0bb669ae1902f294ae48c228c228ffe866` |
 
 Verify the download:
 
 ```bash
-sha256sum Infinity-v1.0.0.apk
-# 6a1336501d37f005a2258691db53fc0bb669ae1902f294ae48c228c228ffe866  Infinity-v1.0.0.apk
+sha256sum Infinity-v1.1.0.apk
+# 57f01cd67eecb621fd71a63efafff57565915b297100f21b65e958dd90dae3c6  Infinity-v1.1.0.apk
 ```
 
 ---
 
 ## 🚀 Install
 
-1. Download `Infinity-v1.0.0.apk`.
+1. Download `Infinity-v1.1.0.apk`.
 2. Allow **Install unknown apps** for your browser / file manager.
 3. Open the APK and install.
 4. Launch **Infinity** and tap **+** to add apps.
@@ -112,7 +113,7 @@ sha256sum Infinity-v1.0.0.apk
 > Needs **Android 7.0 (Nougat)** or newer.
 
 ### झटपट शुरुआत (Hindi)
-1. `Infinity-v1.0.0.apk` डाउनलोड करें।
+1. `Infinity-v1.1.0.apk` डाउनलोड करें।
 2. "अज्ञात स्रोत से इंस्टॉल" चालू करें और APK इंस्टॉल करें।
 3. ऐप खोलें → **+** दबाकर ऐप्स जोड़ें।
 4. किसी आइकॉन को **long-press** करें → Rename / Change icon / Icon size / Uninstall।

@@ -4,6 +4,14 @@ All notable changes to **Infinity** are documented here.
 Format loosely follows [Keep a Changelog](https://keepachangelog.com/) and
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] — 2026-12-17
+
+Updated signed APK build. 🚀
+
+### Packaging
+- New `Infinity-v1.1.0.apk` build (`versionCode` 6) added to `release/` and to the
+  GitHub release, together with a fresh SHA-256 checksum in `release/SHA256SUMS`.
+
 ## [1.0.0] — 2026-12-12
 
 First public release. 🎉
